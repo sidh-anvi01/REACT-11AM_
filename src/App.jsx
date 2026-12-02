@@ -143,18 +143,43 @@
 
 
 
+// import React from 'react'
+// import HomePage from './pages/HomePage'
+// import AboutPage from './pages/AboutPage'
+// const App = () => {
+//   const name="rohan verma"
+//   return (
+//     <div>
+//       <HomePage name={name}/>
+//       <AboutPage name={name}/>
+//     </div>
+//   )
+// }
+
+// export default App
+
+
+
+
+
 import React from 'react'
 import HomePage from './pages/HomePage'
-import AboutPage from './pages/AboutPage'
+import LoginPage from './pages/LoginPage'
 const App = () => {
-  const name="rohan verma"
+
+  const isHome=true 
+
+  if(isHome){
+    return <HomePage/>
+  }else{
+    return <LoginPage/>
+  }
+
   return (
     <div>
-      <HomePage name={name}/>
-      <AboutPage name={name}/>
+      
     </div>
   )
 }
 
 export default App
-

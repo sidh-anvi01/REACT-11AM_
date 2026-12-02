@@ -16,9 +16,16 @@
 import React from 'react'
 
 const HomePage = (props) => {
+
+ const isClicked=true
+
+
   return (
     <div>
-      <h1>{props.name}</h1>
+      {/* <h1>{props.name}</h1> */}
+      <h1 style={{color:!isClicked?"red":"aqua"}}>home oage</h1>
+ {isClicked ? "this is clikcked " :"this is not clicked "}
+
     </div>
   )
 }
