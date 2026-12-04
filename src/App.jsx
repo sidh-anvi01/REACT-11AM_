@@ -162,21 +162,41 @@
 
 
 
+// import React from 'react'
+// import HomePage from './pages/HomePage'
+// import LoginPage from './pages/LoginPage'
+// import StateEx from './components/StateEx'
+// const App = () => {
+
+//   // const isHome=true 
+
+//   // if(isHome){
+//   //   return <HomePage/>
+//   // }else{
+//   //   return <LoginPage/>
+//   // }
+
+//   return (
+//     <div>
+      
+//     </div>
+//   )
+// }
+
+// export default App
+
+
+
+
+
 import React from 'react'
-import HomePage from './pages/HomePage'
-import LoginPage from './pages/LoginPage'
+import StateEx from './components/StateEx'
+
 const App = () => {
-
-  const isHome=true 
-
-  if(isHome){
-    return <HomePage/>
-  }else{
-    return <LoginPage/>
-  }
-
   return (
     <div>
+
+      <StateEx/>
       
     </div>
   )
