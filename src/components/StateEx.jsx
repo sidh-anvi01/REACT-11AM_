@@ -1,13 +1,12 @@
 import React from 'react'
 import { useState } from 'react'
+import { useEffect } from 'react'
 const StateEx = () => {
     const [count, setCount] = useState(0)
     const [liked, setLiked] = useState(true)
     const [isCliked, setIsCLiked] = useState(true)
 
-
-
-
+  
     const incr = () => {
         setCount(count + 1)
     }

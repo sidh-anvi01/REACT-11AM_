@@ -192,14 +192,17 @@
 import React from 'react'
 import StateEx from './components/StateEx'
 import List_rendring from './components/List_rendring'
-
+import UseeffectEx from './components/UseeffectEx'
 const App = () => {
   return (
     <div>
 
       {/* <StateEx/> */}
       
-      <List_rendring/>
+      {/* <List_rendring/> */}
+
+<UseeffectEx/>
+
     </div>
   )
 }
