@@ -193,6 +193,7 @@ import React from 'react'
 import StateEx from './components/StateEx'
 import List_rendring from './components/List_rendring'
 import UseeffectEx from './components/UseeffectEx'
+import AppRoutes from './routes/AppRoutes'
 const App = () => {
   return (
     <div>
@@ -201,7 +202,9 @@ const App = () => {
       
       {/* <List_rendring/> */}
 
-<UseeffectEx/>
+{/* <UseeffectEx/> */}
+
+<AppRoutes/>
 
     </div>
   )
