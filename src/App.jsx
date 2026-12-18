@@ -189,24 +189,76 @@
 
 
 
-import React from 'react'
-import StateEx from './components/StateEx'
-import List_rendring from './components/List_rendring'
-import UseeffectEx from './components/UseeffectEx'
-import AppRoutes from './routes/AppRoutes'
-const App = () => {
-  return (
-    <div>
+// import React from 'react'
+// import StateEx from './components/StateEx'
+// import List_rendring from './components/List_rendring'
+// import UseeffectEx from './components/UseeffectEx'
+// import AppRoutes from './routes/AppRoutes'
+// const App = () => {
+//   return (
+//     <div>
 
-      {/* <StateEx/> */}
+//       {/* <StateEx/> */}
       
-      {/* <List_rendring/> */}
+//       {/* <List_rendring/> */}
 
-{/* <UseeffectEx/> */}
+// {/* <UseeffectEx/> */}
 
-<AppRoutes/>
+// <AppRoutes/>
 
-    </div>
+//     </div>
+//   )
+// }
+
+// export default App
+
+
+
+
+
+
+// import React from 'react'
+// // import HomePage from '../'
+
+
+// import HomePage from "../pages/HomePage"
+
+// const App = () => {
+//   return (
+//     <div>
+      
+//       <HomePage/>
+
+
+
+//     </div>
+//   )
+// }
+
+// export default App
+
+
+
+import React from 'react'
+import HomePage from './pages/HomePage'
+import UserPage from './pages/UserPage'
+import UserContext from './context/UserContext'
+
+
+const App = () => {
+
+
+  const userName="rohan@1233"
+  const surName="rohn@123"
+
+  return (
+    // <div>
+    //   <h1>hello</h1>
+    //   <HomePage/>
+    // </div>
+<UserContext.Provider value={{userName,surName}}>
+    <UserPage/>
+    </UserContext.Provider>
   )
 }
 
