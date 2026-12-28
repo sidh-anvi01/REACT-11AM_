@@ -1,6 +1,6 @@
 
-import React, { useState } from "react";
-
+import React, { Suspense, useState } from "react";
+const Navbar=React.lazy(()=>import("../components/NavBar"))
 function Contact() {
 
   const [formData, setFormData] = useState({
@@ -34,6 +34,12 @@ function Contact() {
 
   return (
     <div style={styles.container}>
+
+
+<Suspense fallback={<h1>this is navbar </h1>}>
+  <Navbar/>
+</Suspense>
+
 
       {/* Hero Section */}
       <section style={styles.hero}>

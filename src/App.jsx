@@ -268,12 +268,29 @@
 
 
 
-import React from 'react'
+import React,{lazy, Suspense} from 'react'
 import CounterPage from './pages/CounterPage'
+// import HomePage from '../src/pages/HomePage'
 
+
+const HomePage =lazy(()=>import("./pages/HomePage"))
+const AboutPage=lazy(()=>import("./pages/AboutPage"))
 const App = () => {
   return (
-    <CounterPage/>
+    <>
+    {/* <CounterPage/> */}
+
+    {/* <HomePage/> */}
+
+
+<Suspense fallback={<h1>hello this is lazy loading.......</h1>}>
+  {/* <HomePage/> */}
+  <AboutPage/>
+</Suspense>
+
+
+
+    </>
   )
 }
 
